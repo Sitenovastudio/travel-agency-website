@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sitenova Studio curates extraordinary luxury holidays, private escapes and unforgettable travel experiences.">
+  <title>Sitenova Studio | Travel Beyond Ordinary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#171714;--cream:#f7f4ed;--paper:#fffefa;--gold:#b9975b;--muted:#77766f;--line:#e8e2d6}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.serif{font-family:"Playfair Display",serif}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.topbar{background:var(--ink);color:#eee8dc;font-size:12px;letter-spacing:.08em;padding:10px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:12px}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;background:var(--paper)}.brand{font-family:"Playfair Display",serif;font-size:23px;letter-spacing:.13em}.brand small{display:block;font:9px "DM Sans",sans-serif;letter-spacing:.35em;color:var(--gold);margin-top:4px}.navlinks{display:flex;gap:28px;font-size:13px;color:#555}.navlinks a:hover{color:var(--gold)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;background:var(--gold);color:white;border:1px solid var(--gold);font-size:12px;letter-spacing:.1em;text-transform:uppercase;transition:.2s;cursor:pointer}.btn:hover{background:#9d7c46}.btn.dark{background:var(--ink);border-color:var(--ink)}.btn.outline{background:transparent;color:var(--ink);border-color:#aaa}.hero{min-height:650px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(12,17,16,.72),rgba(12,17,16,.12)),url('https://images.unsplash.com/photo-151 tropical?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat;position:relative}
+    .hero{background-image:linear-gradient(90deg,rgba(12,17,16,.72),rgba(12,17,16,.12)),url('https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=2000&q=85')}
+    .eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700}.hero .eyebrow{color:#e5c990}.hero h1{font:clamp(48px,7vw,82px)/1.08 "Playfair Display",serif;max-width:700px;margin:22px 0}.hero p{font-size:16px;line-height:1.8;color:#eee;max-width:520px;margin-bottom:32px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .outline{color:white;border-color:#ffffff99}.section{padding:100px 0}.section.cream{background:var(--cream)}.section-head{text-align:center;max-width:650px;margin:0 auto 48px}.section-head h2{font:clamp(34px,4vw,48px) "Playfair Display",serif;margin:13px 0}.section-head p{color:var(--muted);line-height:1.8;font-size:14px}.dest-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.dest{height:360px;position:relative;overflow:hidden;color:white;background:#aaa}.dest img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.dest:hover img{transform:scale(1.06)}.dest:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.72))}.dest-info{position:absolute;z-index:1;bottom:22px;left:20px}.dest-info h3{font:27px "Playfair Display",serif;margin:0 0 5px}.dest-info span{font-size:10px;letter-spacing:.16em;text-transform:uppercase}.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.feature-img{height:530px;width:100%;object-fit:cover}.feature-copy h2{font:clamp(34px,4vw,48px) "Playfair Display",serif;line-height:1.2;margin:15px 0}.feature-copy p{color:var(--muted);line-height:1.9;font-size:14px}.checks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px 0}.checks span{font-size:13px}.checks span:before{content:"✦";color:var(--gold);margin-right:9px}.packages{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.package{background:white;border:1px solid var(--line)}.package img{width:100%;height:220px;object-fit:cover}.package-body{padding:23px}.package-body small{color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-size:10px}.package-body h3{font:25px "Playfair Display",serif;margin:10px 0}.package-body p{font-size:13px;color:var(--muted);line-height:1.7;min-height:44px}.package-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:17px;margin-top:16px;font-size:12px}.package-foot a{color:#9b7944;font-weight:700}.quote{background:var(--ink);color:white;text-align:center;padding:90px 20px}.quote h2{font:clamp(32px,4vw,48px) "Playfair Display",serif;max-width:780px;margin:18px auto}.quote p{color:#c8c4bb;font-size:13px;letter-spacing:.12em}.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}.contact-copy h2{font:44px "Playfair Display",serif;margin:14px 0}.contact-copy p{color:var(--muted);line-height:1.8;font-size:14px}.contact-line{margin-top:24px;font-size:14px}.contact-line b{display:block;font-size:10px;letter-spacing:.15em;color:var(--gold);margin-bottom:7px}.form{display:grid;grid-template-columns:1fr 1fr;gap:15px}.form input,.form select,.form textarea{width:100%;padding:15px;border:1px solid var(--line);background:#fffefa;outline:none}.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--gold)}.form textarea{grid-column:1/-1;min-height:120px;resize:vertical}.form .full{grid-column:1/-1}.footer{background:#11120f;color:#d6d1c7;padding:55px 0 25px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px}.footer p{color:#9e9c94;font-size:13px;line-height:1.8;max-width:350px}.footer h4{font-size:11px;letter-spacing:.15em;color:var(--gold);text-transform:uppercase}.footer a{display:block;color:#c6c2b9;font-size:13px;margin:12px 0}.copyright{border-top:1px solid #33342f;margin-top:35px;padding-top:20px;color:#88877f;font-size:11px;display:flex;justify-content:space-between;gap:12px}.whatsapp{position:fixed;right:22px;bottom:22px;z-index:5;background:#1fa855;color:white;padding:14px 18px;border-radius:40px;font-size:12px;font-weight:700;box-shadow:0 8px 25px #0003}.menu-btn{display:none;background:none;border:0;font-size:24px}
+    @media(max-width:850px){.navlinks{display:none;position:absolute;top:142px;left:0;right:0;background:var(--paper);padding:24px;z-index:4;flex-direction:column;box-shadow:0 10px 20px #0001}.navlinks.show{display:flex}.menu-btn{display:block}.nav>.btn{display:none}.dest-grid{grid-template-columns:repeat(2,1fr)}.feature-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.feature-img{height:390px}.packages{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.topbar .wrap{justify-content:center}.topbar span:last-child{display:none}.nav{height:72px}.navlinks{top:132px}.brand{font-size:20px}.hero{min-height:590px}.hero h1{font-size:49px}.section{padding:70px 0}.dest-grid,.packages{grid-template-columns:1fr 1fr;gap:10px}.dest{height:250px}.dest-info{left:12px;bottom:14px}.dest-info h3{font-size:21px}.dest-info span{font-size:8px}.package img{height:145px}.package-body{padding:14px}.package-body h3{font-size:19px}.package-body p{font-size:11px;min-height:65px}.package-foot{font-size:10px}.checks{grid-template-columns:1fr}.form{grid-template-columns:1fr}.form textarea,.form .full{grid-column:auto}.footer-grid{grid-template-columns:1fr}.copyright{flex-direction:column}.whatsapp{right:12px;bottom:12px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>CURATED JOURNEYS · EXTRAORDINARY EXPERIENCES</span><span>WHATSAPP +91 78751 34104</span></div></div>
+  <header class="wrap nav">
+    <a class="brand" href="#home">SITENOVA STUDIO<small>TRAVEL · DISCOVER · EXPERIENCE</small></a>
+    <nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#destinations">Destinations</a><a href="#experiences">Experiences</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="#contact">Plan Your Trip</a><button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('navlinks').classList.toggle('show')">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home"><div class="wrap">
+      <div class="eyebrow">The art of travelling well</div>
+      <h1>Travel beyond<br>the ordinary.</h1>
+      <p>Thoughtfully curated escapes, remarkable places and meaningful moments. Your next extraordinary journey begins here.</p>
+      <div class="hero-actions"><a class="btn" href="#contact">Start your journey</a><a class="btn outline" href="#destinations">Explore destinations</a></div>
+    </div></section>
+
+    <section class="section" id="destinations"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Where to next?</div><h2>Discover the world, beautifully.</h2><p>From serene island hideaways to iconic cities, find a destination that speaks to your sense of adventure.</p></div>
+      <div class="dest-grid">
+        <a class="dest" href="#contact"><img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80" alt="Maldives island villas"><div class="dest-info"><h3>Maldives</h3><span>Island escapes</span></div></a>
+        <a class="dest" href="#contact"><img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80" alt="Swiss mountain scenery" onerror="this.src='https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80'"><div class="dest-info"><h3>Switzerland</h3><span>Alpine wonders</span></div></a>
+        <a class="dest" href="#contact"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Dubai skyline"><div class="dest-info"><h3>Dubai</h3><span>City of possibilities</span></div></a>
+        <a class="dest" href="#contact"><img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80" alt="Santorini Greece"><div class="dest-info"><h3>Greece</h3><span>Mediterranean charm</span></div></a>
+      </div>
+    </div></section>
+
+    <section class="section cream" id="about"><div class="wrap feature-grid">
+      <img class="feature-img" src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1100&q=85" alt="Beautiful lake and mountain travel landscape">
+      <div class="feature-copy"><div class="eyebrow">A more personal way to travel</div><h2>Every journey should feel like it was made for you.</h2><p>At Sitenova Studio, we believe the best journeys are more than destinations. They are the little details, the unexpected discoveries and the memories you carry home.</p><p>Tell us what inspires you. We'll help shape a trip around your pace, your interests and the experiences that matter most.</p><div class="checks"><span>Thoughtful trip planning</span><span>Handpicked destinations</span><span>Personalized experiences</span><span>Friendly booking support</span></div><a class="btn dark" href="#contact">Let's plan together</a></div>
+    </div></section>
+
+    <section class="section" id="experiences"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Travel your way</div><h2>Journeys worth remembering.</h2><p>Explore a few ways to make your next getaway extraordinary. Every itinerary can be tailored to your preferences.</p></div>
+      <div class="packages">
+        <article class="package"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=80" alt="Tropical beach"><div class="package-body"><small>Relax & recharge</small><h3>Island Retreats</h3><p>Slow mornings, clear waters and beautiful stays by the sea.</p><div class="package-foot"><span>Custom itineraries</span><a href="#contact">Enquire →</a></div></div></article>
+        <article class="package"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Mountain landscape"><div class="package-body"><small>Explore & discover</small><h3>Mountain Escapes</h3><p>Fresh alpine air, scenic routes and unforgettable views.</p><div class="package-foot"><span>Custom itineraries</span><a href="#contact">Enquire →</a></div></div></article>
+        <article class="package"><img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80" alt="European city"><div class="package-body"><small>Culture & connection</small><h3>City Experiences</h3><p>Discover local culture, celebrated landmarks and hidden gems.</p><div class="package-foot"><span>Custom itineraries</span><a href="#contact">Enquire →</a></div></div></article>
+      </div>
+    </div></section>
+
+    <section class="quote"><div class="eyebrow">The world is waiting</div><h2 class="serif">“Collect moments, not just destinations.”</h2><p>YOUR NEXT CHAPTER STARTS WITH A JOURNEY</p><a class="btn" href="#contact">Create your escape</a></section>
+
+    <section class="section cream" id="contact"><div class="wrap contact-grid">
+      <div class="contact-copy"><div class="eyebrow">Let's make it happen</div><h2>Tell us where you dream of going.</h2><p>Share a few details and our team will connect with you to discuss your travel plans.</p>
+        <div class="contact-line"><b>WHATSAPP / CALL</b><a href="https://wa.me/917875134104">+91 78751 34104</a></div>
+        <div class="contact-line"><b>EMAIL</b><a href="mailto:hello.sitenovastudio@gmail.com">hello.sitenovastudio@gmail.com</a></div>
+      </div>
+      <form class="form" id="bookingForm">
+        <input name="name" placeholder="Your name" required>
+        <input name="phone" placeholder="Phone / WhatsApp" required>
+        <input name="destination" placeholder="Dream destination" required>
+        <select name="travellers" required><option value="">Number of travellers</option><option>1</option><option>2</option><option>3–4</option><option>5–8</option><option>9+</option></select>
+        <input name="date" type="date" aria-label="Preferred travel date">
+        <select name="budget"><option value="">Approx. budget</option><option>Under ₹50,000</option><option>₹50,000–₹1 lakh</option><option>₹1–2 lakh</option><option>₹2 lakh+</option><option>Let's discuss</option></select>
+        <textarea name="message" placeholder="Tell us a little about the trip you have in mind"></textarea>
+        <button class="btn dark full" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+    </div></section>
+  </main>
+
+  <footer class="footer"><div class="wrap">
+    <div class="footer-grid"><div><a class="brand" href="#home">SITENOVA STUDIO<small>TRAVEL · DISCOVER · EXPERIENCE</small></a><p>Curating extraordinary journeys and thoughtful travel experiences. Your world, your way.</p></div>
+      <div><h4>Explore</h4><a href="#destinations">Destinations</a><a href="#experiences">Experiences</a><a href="#about">About us</a></div>
+      <div><h4>Get in touch</h4><a href="https://wa.me/917875134104">WhatsApp: +91 78751 34104</a><a href="mailto:hello.sitenovastudio@gmail.com">hello.sitenovastudio@gmail.com</a></div>
+    </div>
+    <div class="copyright"><span>© <span id="year"></span> Sitenova Studio. All rights reserved.</span><span>Travel beyond ordinary.</span></div>
+  </div></footer>
+  <a class="whatsapp" href="https://wa.me/917875134104?text=Hello%20Sitenova%20Studio%2C%20I%27d%20like%20to%20plan%20a%20trip." target="_blank" rel="noopener">☏ Chat on WhatsApp</a>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const data = new FormData(this);
+      const lines = [
+        'Hello Sitenova Studio! I would like to enquire about a trip.',
+        'Name: ' + data.get('name'),
+        'Phone: ' + data.get('phone'),
+        'Destination: ' + data.get('destination'),
+        'Travellers: ' + data.get('travellers'),
+        'Travel date: ' + (data.get('date') || 'Flexible'),
+        'Budget: ' + (data.get('budget') || 'Not specified'),
+        'Message: ' + (data.get('message') || '—')
+      ];
+      window.open('https://wa.me/917875134104?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+    });
+  </script>
+</body>
+</html>
